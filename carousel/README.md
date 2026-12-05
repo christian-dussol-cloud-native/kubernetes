@@ -107,8 +107,7 @@ These carousels are designed for:
 
 ---
 
-## 📝 License
-
+## 📝 Licenses
 These resources are shared for educational purposes. Please reference the original author when sharing.
 
 ---
