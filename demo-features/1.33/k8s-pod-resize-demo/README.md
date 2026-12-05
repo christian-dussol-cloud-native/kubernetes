@@ -192,11 +192,10 @@ Contributions welcome! Please:
 3. Test your changes thoroughly
 4. Submit a pull request
 
-## 📝 License
+## 📝 Licenses
+Code (manifests, scripts, configuration) is licensed under the [Apache License 2.0](../../../LICENSE). Documentation is licensed under [CC BY-SA 4.0](../../../LICENSE-content).
 
-All resources in this organization are shared under Creative Commons Attribution-ShareAlike 4.0 International License unless otherwise specified.
-
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0) [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ## 🔗 Related Resources
 
